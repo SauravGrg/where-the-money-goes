@@ -31,3 +31,17 @@ def clean_organization_name(name):
     
 print(clean_organization_name("Parks Canada | Parcs Canada"))
 print(clean_organization_name("Parks Canada"))
+
+def clean_vendor_name(name):
+    name = name.upper()
+    name = name.replace(",", " ")
+    name = name.replace(".", "")
+    name = name.split()
+    name = " ".join(name)
+    return name
+
+print(clean_vendor_name("Simzer  Design, Inc."))
+print(clean_vendor_name("  csa group  "))
+print(clean_vendor_name("Boardroom Metrics,Inc"))
+print(clean_vendor_name("I.B.M. Canada, Ltd."))
+print(clean_vendor_name(""))
